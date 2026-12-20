@@ -1,4 +1,4 @@
-# RAGTrust : Intelligent RAG Evaluation & Reliability Framework
+# Intelligent RAG Evaluation & Reliability Framework
 ### Can Your RAG System Prove What It Says?
 
 <p align="center">
